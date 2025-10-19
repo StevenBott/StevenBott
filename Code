@@ -1,0 +1,19 @@
+const readline = require("readline");
+
+// Create input/output interface
+const rl = readline.createInterface({
+  input: process.stdin,
+  output: process.stdout,
+});
+
+// Ask for the user's name
+rl.question("What is your name? ", function(name) {
+  // 👇 This is where we check for "steven"
+  if (name.toLowerCase() === "steven") {
+    console.log("Whoa, that's my favorite name!");
+  } else {
+    console.log(`Hello, ${name}! Nice to meet you.`);
+  }
+
+  rl.close(); // Always close when done
+});
